@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "YouTube Summarizer": {
+      "command": "/Users/tayyabkhan/anaconda3/bin/python3",
+      "args": [
+        "/Users/tayyabkhan/Documents/mcp-try/main.py"
+      ]
+    }
+  }
+}
+
